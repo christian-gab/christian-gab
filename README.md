@@ -13,6 +13,4 @@ Linkedin: https://www.linkedin.com/in/christiangdev/
 
 Portfólio: https://portfolio-chrisitiangabriel.vercel.app/
 
-Email: christiandeveloper@gmail.com
-
-🌟 "A tecnologia é um universo em constante expansão, e estou aqui para explorá-lo."
+Email: christiandeveloper123@gmail.com
