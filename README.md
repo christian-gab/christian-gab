@@ -31,7 +31,7 @@ Desenvolvedor front-end criando aplicações web modernas, responsivas e acessí
 | Projeto | Descrição | Stack | Links |
 | --- | --- | --- | --- |
 | **iClean** | Plataforma gamificada de incentivo a práticas sustentáveis, com feed comunitário, catálogo de ações ecológicas, pontos, níveis, conquistas, ranking e validação de fotos por IA. | Vue 3, TypeScript, Tailwind CSS, Pinia, Node.js, Express, MySQL, Gemini | [Demo](https://i-clean-three.vercel.app/) · [Front](https://github.com/christian-gab/IClean) · [Back](https://github.com/christian-gab/IClean-back-end) |
-| **Portfólio** | Site pessoal com apresentação, projetos e contato. | Vue 3, TypeScript, Vite, CSS | [Site](https://portfolio-christian-flax.vercel.app/) · [Repo](https://github.com/christian-gab/portfolio-2.0-front-end) |
+| **Portfólio** | Site pessoal com apresentação, projetos e contato. | Vue 3, TypeScript, Vite, CSS | [Site](https://portfolio-christian-flax.vercel.app/) · [Repo](https://github.com/christian-gab/portfolio-christian) |
 | **Gerenciador de Contatos** | Cadastro, visualização e remoção de contatos, com manipulação de DOM e Programação Orientada a Objetos. | HTML, CSS, JavaScript | [Demo](https://gerenciador-de-contatos-tau.vercel.app/) · [Repo](https://github.com/christian-gab/Gerenciador-de-Contatos) |
 | **WeatherNow** | Previsão do tempo em tempo real para qualquer cidade, consumindo API meteorológica. | HTML, CSS, JavaScript | [Demo](https://weather-project-inky-two.vercel.app/) · [Repo](https://github.com/christian-gab/Weather-Project) |
 | **Jokes Card** | Cartas interativas que giram para revelar piadas e respostas. | Next.js, React, TypeScript, Tailwind CSS, Framer Motion | [Demo](https://jokes-card.vercel.app/) · [Repo](https://github.com/christian-gab/JokeAPI) |
